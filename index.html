@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Haute Couture & Fashion House</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="logo">AURA<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-btn">
+            <a href="#contact" class="btn-gold">Book Appointment</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="subtitle">ELEGANCE REDEFINED</span>
+            <h1>Elegance Is An Attitude</h1>
+            <p>Discover bespoke couture crafted with passion, precision, and timeless elegance.</p>
+
+            <div class="hero-btns">
+                <a href="#collections" class="btn-primary">Explore Collections</a>
+                <a href="#contact" class="btn-secondary">Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections">
+        <div class="section-header">
+            <h2>Our Signature Collections</h2>
+            <div class="line"></div>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="couture">Haute Couture</button>
+            <button class="filter-btn" data-filter="ready">Ready-To-Wear</button>
+            <button class="filter-btn" data-filter="bridal">Bridal</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="gallery-grid">
+            <div class="gallery-item couture">
+                <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80" alt="Collection Item">
+                <div class="overlay">
+                    <h3>Velvet Noir Gown</h3>
+                    <p>Haute Couture 2026</p>
+                </div>
+            </div>
+
+            <div class="gallery-item bridal">
+                <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=800&q=80" alt="Collection Item">
+                <div class="overlay">
+                    <h3>Royal Silk Lehenga</h3>
+                    <p>Bridal Heritage</p>
+                </div>
+            </div>
+
+            <div class="gallery-item ready">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="Collection Item">
+                <div class="overlay">
+                    <h3>Urban Chic Blazer</h3>
+                    <p>Ready-To-Wear</p>
+                </div>
+            </div>
+
+            <div class="gallery-item couture">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Collection Item">
+                <div class="overlay">
+                    <h3>Golden Mirage Evening Wear</h3>
+                    <p>Haute Couture 2026</p>
+                </div>
+            </div>
+
+            <div class="gallery-item ready">
+                <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=80" alt="Collection Item">
+                <div class="overlay">
+                    <h3>Minimalist Satin Dress</h3>
+                    <p>Ready-To-Wear</p>
+                </div>
+            </div>
+
+            <div class="gallery-item bridal">
+                <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=800&q=80" alt="Collection Item">
+                <div class="overlay">
+                    <h3>Celestial Veil Ensemble</h3>
+                    <p>Bridal Special</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80" alt="Fashion Atelier">
+        </div>
+        <div class="about-text">
+            <h2>Crafting Dreams Into Reality</h2>
+            <div class="line left-align"></div>
+            <p>At AURA, fashion design is treated as a high-art form. Every piece is handcrafted by master artisans using premium fabrics, intricate embroidery, and modern silhouette tailoring.</p>
+            <p>We believe in sustainable luxury that reflects individual personality while respecting timeless aesthetics.</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>12+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>350+</h3>
+                    <p>Custom Designs</p>
+                </div>
+                <div class="stat-item">
+                    <h3>15</h3>
+                    <p>Global Runway Shows</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <h2>Bespoke Services</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-scissors"></i>
+                <h3>Custom Tailoring</h3>
+                <p>Personalized design consultation followed by precise custom fitting and tailoring.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-gem"></i>
+                <h3>Bridal Couture</h3>
+                <p>Exclusive bridal gowns and traditional attire crafted to turn your big day into magic.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-shirt"></i>
+                <h3>Wardrobe Styling</h3>
+                <p>Professional wardrobe consultation for events, media shoots, and personal branding.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2>Book A Consultation</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="contact-container">
+            <form class="contact-form" id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" required placeholder="Your Full Name">
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder="Your Email Address">
+                </div>
+                <div class="input-group">
+                    <select id="service-type">
+                        <option value="couture">Haute Couture</option>
+                        <option value="bridal">Bridal Wear</option>
+                        <option value="styling">Styling Session</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="5" required placeholder="Tell us about your requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">Send Appointment Request</button>
+                <div id="formStatus" class="form-status"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">AURA<span>.</span></div>
+            <p>High Fashion & Bespoke Atelier</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Fashion Atelier. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+  </html>
